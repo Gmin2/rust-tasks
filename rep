@@ -1,0 +1,35 @@
+{
+  "user": {
+    "email": "jamesbond@example.com",
+    "role": "staff"
+  },
+  "tasks": [
+    {
+      "id": "...",
+      "title": "...",
+      "status": "todo",
+      "priority": "high",
+      "assigned_to": "jamesbond@example.com"
+    },
+    {
+      "id": "...",
+      "title": "...",
+      "status": "todo",
+      "priority": "medium",
+      "assigned_to": "jamesbond@example.com"
+    },
+    {
+      "id": "...",
+      "title": "...",
+      "status": "todo",
+      "priority": "low",
+      "assigned_to": "jamesbond@example.com"
+    }
+  ],
+  "summary": {
+    "total_assigned_tasks": 3
+  },
+  "cache": {
+    "hit": false
+  }
+}
